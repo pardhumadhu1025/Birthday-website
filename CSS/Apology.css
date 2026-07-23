@@ -1,0 +1,220 @@
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+}
+
+body{
+
+    width:100%;
+
+    height:100vh;
+
+    overflow:hidden;
+
+    background:#FFEFF5;
+
+    font-family:Arial, Helvetica, sans-serif;
+
+}
+
+.container{
+
+    width:100%;
+
+    height:100vh;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    padding:50px;
+
+    position: relative;
+
+}
+
+.character-section{
+
+    width:35%;  
+
+    height:100%;
+
+    position:relative;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.character{
+
+    width:350px;
+
+}
+
+/* Empty right side */
+
+.panel-section{
+
+    width:60%;
+
+    height:100%;
+
+    position: relative;
+
+}
+
+
+/* ---------------- Hover Area ---------------- */
+
+#letterHover{
+
+    position:absolute;
+
+    width:55px;
+
+    height:60px;
+
+    top:225px;
+
+    left:230px;
+
+    background:red;
+
+    opacity:0;
+
+    cursor:pointer;
+
+    z-index:100;
+
+}
+
+.letter-panel{
+
+    position:absolute;
+
+    left:20px;          /* or whatever position you settled on */
+
+    top:50%;
+
+    width:550px;
+
+    height:650px;
+
+    background:#FFF8E7;
+
+    border-radius:15px;
+
+    padding:30px;
+
+    box-shadow:0px 10px 30px rgba(0,0,0,.2);
+
+    transform:translateY(-50%) scaleX(0);
+
+    transform-origin:left center;
+
+    opacity:1;
+
+    transition:
+        transform 0.4s ease,
+        opacity 0.4s ease;
+
+}
+
+.letter-panel h2{
+
+    color:#D2042D;
+
+}
+
+.letter-panel p{
+
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size:24px;
+
+    line-height:1.5;
+
+    color:#6D1F3A;
+
+    text-align:justify;
+
+    letter-spacing:0.5px;
+
+    margin-top:20px;
+
+}
+
+.instruction{
+
+    position:absolute;
+
+    bottom:60px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    background:#D2042D;
+
+    color:white;
+
+    padding:12px 22px;
+
+    border-radius:30px;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    box-shadow:0 6px 15px rgba(0,0,0,.2);
+
+    user-select:none;
+
+}
+
+#forgiveBtn{
+
+    position:absolute;
+
+    bottom:25px;
+
+    right:25px;
+
+    background:#D2042D;
+
+    color:white;
+
+    border:none;
+
+    padding:12px 22px;
+
+    border-radius:25px;
+
+    font-size:16px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+}
+
+#forgiveBtn:hover{
+
+    background:#b10226;
+
+    transform:scale(1.05);
+
+}

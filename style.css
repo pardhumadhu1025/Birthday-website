@@ -1,0 +1,288 @@
+/* ========== GOOGLE FONT ========== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+
+/* ========== RESET ========== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+/* ========== BODY ========== */
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:linear-gradient(135deg,#FFF8F2,#FDF3EA);
+
+    height:100vh;
+
+    overflow:hidden;
+
+}
+
+
+/* ========== MAIN CONTAINER ========== */
+
+.container{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    height:100vh;
+
+    width:100%;
+
+    padding:60px;
+
+}
+
+
+/* ========== LEFT PANEL ========== */
+
+.left-panel{
+
+    width:45%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+
+#foxImage{
+
+    width:600px;
+
+    max-width:100%;
+
+    height:auto;
+
+}
+
+
+/* ========== RIGHT PANEL ========== */
+
+.right-panel{
+
+    width:45%;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+
+/* ========== HEADING ========== */
+
+h1{
+
+    color:#D2042D;
+
+    font-size:2.5rem;
+
+    margin-bottom:10px;
+
+}
+
+
+.subtitle{
+
+    color:#555;
+
+    margin-bottom:40px;
+
+}
+
+
+/* ========== PASSWORD BOXES ========== */
+
+.password-container{
+
+    display:flex;
+
+    gap:15px;
+
+    margin-bottom:30px;
+
+}
+
+
+.password-box{
+
+    width:55px;
+
+    height:60px;
+
+    background:#FFFFFF;
+
+    border-radius:15px;
+
+    border:2px solid #D2042D;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:2rem;
+
+    font-weight:bold;
+
+    color:#D2042D;
+
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+
+}
+
+
+/* ========== KEYPAD ========== */
+
+.keypad{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,90px);
+
+    gap:18px;
+
+}
+
+
+/* ========== BUTTONS ========== */
+
+.key{
+
+    height:75px;
+
+    border:none;
+
+    border-radius:50%;
+
+    font-size:1.3rem;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    background:#D2042D;
+
+    color:#FFFFFF;
+
+    box-shadow:0 8px 15px rgba(210,4,45,0.25);
+
+    transition:all .25s ease;
+
+}
+
+
+.key:hover{
+
+    background:#A90329;
+
+    transform:translateY(-4px);
+
+    box-shadow:0 12px 22px rgba(210,4,45,0.35);
+
+}
+
+
+.key:active{
+
+    transform:scale(.94);
+
+}
+
+
+.action{
+
+    background:#8B0000;
+
+}
+
+
+.action:hover{
+
+    background:#650000;
+
+}
+
+/* ========== MESSAGE ========== */
+
+#message{
+
+    height:30px;
+
+    margin-bottom:20px;
+
+    color:#D2042D;
+
+    font-weight:500;
+
+    text-align:center;
+
+}
+
+/* ========== SHAKE ANIMATION ========== */
+
+@keyframes shake {
+
+    0%   { transform: translateX(0); }
+
+    20%  { transform: translateX(-8px); }
+
+    40%  { transform: translateX(8px); }
+
+    60%  { transform: translateX(-8px); }
+
+    80%  { transform: translateX(8px); }
+
+    100% { transform: translateX(0); }
+
+}
+
+.shake{
+
+    animation: shake 0.45s ease;
+
+}
+
+/* ==========================================
+   PAGE FADE OUT
+========================================== */
+
+.fade-out{
+
+    animation:fadeOut 1s forwards;
+
+}
+
+@keyframes fadeOut{
+
+    from{
+
+        opacity:1;
+
+    }
+
+    to{
+
+        opacity:0;
+
+    }
+
+}
